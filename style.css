@@ -1,0 +1,30 @@
+.box {
+  background: linear-gradient(to bottom, #4a90e2, #357abd);
+  padding: 40px;
+  border-radius: 20px;
+  display: flex;
+  flex-direction: column;   /* العناصر فوق بعض */
+  align-items: center;      /* يوسّطهم بالعرض */
+}
+
+.circle {
+  width: 160px;
+  height: 160px;
+  border-radius: 50%;
+  margin-top: 20px;         /* مسافة بين h3 والدائرة */
+  background: linear-gradient(to bottom, #6a5acd, #483d8b);
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+h3 {
+  color: white;
+  margin: 0;
+}
+
+h1 {
+  color: white;
+  margin: 0;
+}
